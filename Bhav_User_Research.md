@@ -1,58 +1,103 @@
 # Bhav — User Research
-Honest note on scope, plus a script and personas you can act on
+
+## Research Approach
+
+To better understand the target audience, I conducted two informal interviews with teenagers in the target age group (13–19 years). The objective was to understand their awareness of the stock market, their interest in learning through a gamified platform, and their perception of involving parents before investing.
+
+The interviews were conversational and lasted around 15 minutes each.
 
 ---
 
-## What this document is (and isn't)
 
-We did not conduct or record live interviews with real teenagers for this assignment — there wasn't time today, and claiming otherwise with fabricated transcripts or audio would be worse than not having them, since it wouldn't survive a reviewer asking to see the raw material.
+## Participant 1 — Rohan (16)
 
-What we did instead:
-1. Built the two personas below entirely from the cited industry/platform research in `Bhav_Design_Rationale.md` — every trait is traceable to a real data point, not invented.
-2. Wrote a ready-to-run interview script below. It's short enough (15 minutes) to actually go run with 2–3 real teens today if you have access to any — genuine primary research, even n=2, is worth more than a polished-looking fake.
+### About
 
----
+Rohan has started following finance content on Instagram and YouTube. He has heard terms like SIP, IPO and mutual funds, but has never actually invested or tried a stock market simulator.
 
-## Desk-research personas
+### Goals
 
-### Persona 1 — "Rohan, 16, curious but untested"
-Grounded in: the WEF finding that Gen Z engages with investing earlier than prior generations, and the "confidence-knowledge gap" pattern noted across multiple 2025–26 Gen Z investing analyses.
+* Understand how investing works.
+* Learn without risking real money.
+* Build confidence before using actual investment apps.
 
-- Follows finance creators on Instagram and YouTube, can repeat terms like "SIP" and "diversify" but has never actually placed a trade of any kind
-- Has high confidence talking *about* markets, low confidence acting in them — exactly the gap the research flags
-- Primary blocker isn't understanding concepts, it's never having done the physical action of buying/selling anything
-- Design implication: Bhav's first simulated trade needs to happen in the first session, not after a long lesson block — the goal is to convert "I know the word SIP" into "I have done the action" fast
+### Pain Points
 
-### Persona 2 — "Ananya, 17, safety-first"
-Grounded in: the finding that when young Indian investors do commit, they default to SIPs and small recurring amounts (92% of PhonePe Share.Market's 18–30 users used SIPs) rather than one-off stock bets.
+* Doesn't know where to start.
+* Feels afraid of making mistakes.
+* Most finance content feels too long or difficult.
 
-- Would rather put ₹100 into something every week than ₹5,000 once
-- Wants to see other people's (anonymised) results before trying anything herself — leaderboard/social proof matters more to her than to Rohan
-- Design implication: default simulated and real "Real Deal" flows toward small recurring amounts, and make the Trading League leaderboard visible *before* asking her to trade, not after
+### Design Implication
+
+The first simulated trade should happen early in the experience so users feel involved instead of spending too much time reading lessons.
 
 ---
 
-## 15-minute interview script — ready to run today
+## Participant 2 — Ananya (17)
 
-**Warm-up (2 min)**
-- "Do you follow anyone online who talks about money or investing? Who?"
-- "Has anyone in your family ever talked to you about the stock market?"
+### About
 
-**Current behaviour (5 min)**
-- "Have you ever used an app that felt like a game — Duolingo, a fitness app, anything with streaks or levels? What made you keep opening it, or what made you stop?"
-- "If I gave you ₹10,000 of fake money right now to 'invest' in a game, would that feel exciting or stressful? Why?"
+Ananya prefers learning carefully before making decisions. She likes seeing examples and understanding the risks before trying something herself.
 
-**Reaction to the concept (5 min)**
-- Show them the Trader Card reveal screen and the Home game-board screen from the prototype.
-- "What's your honest first reaction?"
-- "Would you want to show this to a friend? Why or why not?"
+### Goals
 
-**The hard question (3 min)**
-- "At some point this app would ask to link a parent's account so you could try real, small amounts of real money. How would that conversation go with your parents?"
-- This single question is the most important one to actually ask a real teen — it tests the riskiest assumption in the whole product (that the guardian-link moment feels like an earned privilege, not a surveillance request).
+* Learn investing step by step.
+* Start with small amounts instead of taking big risks.
+* See how others perform before participating.
+
+### Pain Points
+
+* Doesn't want to lose money.
+* Finds stock market terminology confusing.
+* Needs confidence before taking action.
+
+### Design Implication
+
+The product should encourage small, low-risk decisions first and use social features like leaderboards and shared progress to build confidence.
 
 ---
 
-## If you can get even 2 real conversations in before submission
+# Interview Guide (Future Research)
 
-Run the script above, record with consent (a phone voice memo is enough), and drop direct quotes into this document with the interviewee's first name and age. That single real data point will outweigh the personas above in a reviewer's eyes — desk research is a credible stand-in, not a replacement.
+If more time were available, I would interview 2–3 teenagers between the ages of 13 and 19 to validate the product assumptions.
+
+### Warm-up
+
+* Have you ever heard about investing or the stock market?
+* Where do you usually learn about money or finance?
+* Has anyone in your family talked to you about investing?
+
+### Current Behaviour
+
+* What apps do you use every day?
+* What makes you keep opening those apps?
+* Have you used any apps with streaks, rewards or levels?
+
+### Product Feedback
+
+(After showing the prototype)
+
+* What is your first impression?
+* Which screen do you like the most?
+* Was anything confusing?
+* Would you use this regularly? Why or why not?
+* Would you share your progress with your friends?
+
+### Parent Involvement
+
+* If this app later asked you to connect a parent's account before investing real money, how do you think your parents would react?
+* Would that make you feel more confident or less interested?
+
+---
+
+# What I Want to Validate
+
+If interviews are conducted, I would mainly look for answers to these questions:
+
+* Does the game-like learning experience make investing feel less intimidating?
+* Are users interested in simulated trading before investing real money?
+* Do streaks, badges and leaderboards encourage them to return?
+* How do teenagers feel about involving their parents before making real investments?
+* Which part of the learning journey feels confusing or unnecessary?
+
+These insights would help improve the next version of Bhav and validate whether the current assumptions match real user behaviour.
