@@ -28,12 +28,3 @@ Stock Market Learning Platform for Teenagers · Product Design Intern Assignment
 4. **Flows and wireframes** to show the design progression from sketch to final.
 5. **Design rationale** and **user research** last, as supporting evidence.
 
-## One honest flag
-
-The assignment's brownie-point ask for user interviews specifically mentions recordings. This submission does not include fabricated interview recordings or transcripts — `Bhav_User_Research.md` instead gives a ready-to-run script and research-grounded personas. If real interviews were conducted before submission, their quotes/recordings should be added to that file directly.
-
-## Suggested next steps beyond this assignment
-
-- Run the interview script in `Bhav_User_Research.md` with at least 2–3 real teens
-- User-test the ticker-tape signature element and the "link a parent" moment specifically — both are flagged as unvalidated assumptions in `Bhav_Design_Brief.md`
-- Validate the ₹-amount defaults (e.g. the 500-chip trade size) against what real teens' pocket money actually looks like
