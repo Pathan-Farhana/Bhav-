@@ -204,7 +204,7 @@
 
 <div class="lab-header">
   <h1>Bhav — interactive prototype</h1>
-  <p>Click the buttons below to jump between key screens. This is the same file used for the "Final UI" and wireframe deliverables.</p>
+  <p>Tap directly inside the phone — quiz options, level nodes, buttons, and the bottom tab bar all navigate for real. The row below is just a quick-jump shortcut for reviewers, not the only way through.</p>
 </div>
 
 <div class="controls" id="controls"></div>
@@ -216,11 +216,11 @@
   <div class="screen active" data-screen="quiz">
     <div class="ticker"><span>+12 XP earned · RELIANCE ▲1.2% · Priya just overtook you · new badge: First Bhav · TCS ▼0.4% · streak day 4</span></div>
     <div class="content">
-      <div class="progress-dots">
-        <div class="dot done"></div><div class="dot done"></div><div class="dot"></div><div class="dot"></div>
+      <div class="progress-dots" id="quizDots">
+        <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
       </div>
       <h2 class="title">What's your trading vibe?</h2>
-      <p class="sub">Question 2 of 4 — there's no wrong answer, this just picks your starter card.</p>
+      <p class="sub" id="quizQNum">Question 1 of 4 — there's no wrong answer, this just picks your starter card. Tap any option.</p>
       <div class="quiz-option"><span class="quiz-emoji">😌</span> I'd rather wait and watch before doing anything</div>
       <div class="quiz-option"><span class="quiz-emoji">⚡</span> I want to jump in and figure it out as I go</div>
       <div class="quiz-option"><span class="quiz-emoji">📊</span> I want to understand the "why" before I move</div>
@@ -247,7 +247,7 @@
         <div class="badge-pill">🔥 day 1 streak</div>
       </div>
       <div style="height:24px;"></div>
-      <button class="btn-primary">Start Rookie phase</button>
+      <button class="btn-primary" id="startPhaseBtn">Start Rookie phase</button>
     </div>
   </div>
 
@@ -336,8 +336,25 @@
         <span style="font-size:12px; color:var(--text-2);">chips</span>
       </div>
       <p class="sub">You'll own ~3.37 shares · balance after: ₹11,950</p>
-      <button class="btn-primary">Confirm practice buy</button>
+      <button class="btn-primary" id="confirmTradeBtn">Confirm practice buy</button>
       <button class="btn-ghost">What's an order type?</button>
+    </div>
+  </div>
+
+  <!-- SCREEN 5b: Trade confirmed / reward -->
+  <div class="screen" data-screen="reward">
+    <div class="ticker"><span>+40 XP earned · badge unlocked: First Bhav · streak day 4 saved</span></div>
+    <div class="content" style="text-align:center; padding-top:60px;">
+      <div class="avatar-circle" style="width:90px; height:90px; font-size:36px;">🎉</div>
+      <h2 class="title" style="margin-top:10px;">Practice buy confirmed</h2>
+      <p class="sub">You now own ~3.37 shares of TATASTEEL — chips only, nothing real at risk.</p>
+      <div class="badge-row" style="justify-content:center;">
+        <div class="badge-pill">🏅 First Bhav</div>
+        <div class="badge-pill">+40 XP</div>
+      </div>
+      <div style="height:24px;"></div>
+      <button class="btn-primary" id="toLeagueBtn">See this week's league</button>
+      <button class="btn-ghost" onclick="show('home')">Back to my path</button>
     </div>
   </div>
 
@@ -352,7 +369,7 @@
       <div class="lb-row me"><div class="lb-rank">3</div><div class="lb-avatar">🐂</div><div class="lb-name">You</div><div class="lb-pts">+11.9%</div></div>
       <div class="lb-row"><div class="lb-rank">4</div><div class="lb-avatar">🦊</div><div class="lb-name">Ishaan M.</div><div class="lb-pts">+9.4%</div></div>
       <div class="lb-row"><div class="lb-rank">5</div><div class="lb-avatar">🐨</div><div class="lb-name">Meera T.</div><div class="lb-pts">+7.1%</div></div>
-      <button class="btn-primary" style="margin-top:14px;">Challenge a friend</button>
+      <button class="btn-primary" id="challengeBtn" style="margin-top:14px;">Challenge a friend</button>
     </div>
     <div class="tab-bar">
       <div class="tab"><div class="tab-icon"></div>home</div>
@@ -375,8 +392,8 @@
         <div class="big-pct">+11.9%</div>
         <p style="font-size:12px; color:var(--text-2);">rank #3 · Team Bulls of 11B</p>
       </div>
-      <button class="btn-primary">Share to story</button>
-      <button class="btn-ghost">Invite a friend to my crew</button>
+      <button class="btn-primary" id="shareStoryBtn">Share to story</button>
+      <button class="btn-ghost" id="inviteCrewBtn">Invite a friend to my crew</button>
     </div>
   </div>
 
@@ -392,8 +409,10 @@
       <div class="lesson-card">
         <p><strong>18 or older:</strong> Complete your own quick KYC and start with small, guarded limits that rise as you keep making good calls.</p>
       </div>
-      <button class="btn-primary">Link a parent's account</button>
-      <button class="btn-ghost">I'm 18+, start my own KYC</button>
+      <div id="realdealActions">
+        <button class="btn-primary">Link a parent's account</button>
+        <button class="btn-ghost">I'm 18+, start my own KYC</button>
+      </div>
     </div>
   </div>
 
@@ -408,24 +427,112 @@
     ['home','3 · Home / game board'],
     ['lesson','4 · Microlesson'],
     ['trade','5 · Simulated trade'],
-    ['league','6 · Trading league'],
-    ['share','7 · Share card'],
-    ['realdeal','8 · Real Deal unlock'],
+    ['reward','6 · Trade confirmed'],
+    ['league','7 · Trading league'],
+    ['share','8 · Share card'],
+    ['realdeal','9 · Real Deal unlock'],
   ];
   order.forEach(([id, label]) => {
     const b = document.createElement('button');
     b.textContent = label;
-    b.onclick = () => show(id, b);
+    b.dataset.target = id;
+    b.onclick = () => show(id);
     if (id === 'quiz') b.classList.add('active');
     controls.appendChild(b);
   });
-  function show(id, btn){
+
+  function show(id){
     screens.forEach(s => s.classList.toggle('active', s.dataset.screen === id));
-    [...controls.children].forEach(c => c.classList.remove('active'));
-    btn.classList.add('active');
+    [...controls.children].forEach(c => c.classList.toggle('active', c.dataset.target === id));
+    const active = document.querySelector('.screen.active .content');
+    if (active) active.scrollTop = 0;
   }
+  window.show = show;
+
+  // quiz screen: any option tap advances the quiz, 4th tap reveals the card
+  let quizStep = 0;
+  const quizTitles = [
+    "What's your trading vibe?",
+    "How do you usually make decisions?",
+    "What worries you most about investing?",
+    "Last one — pick your instinct"
+  ];
   document.querySelectorAll('.quiz-option').forEach(o => {
-    o.onclick = () => show('card', controls.children[1]);
+    o.onclick = () => {
+      quizStep++;
+      const dots = document.querySelectorAll('#quizDots .dot');
+      dots.forEach((d,i) => d.classList.toggle('done', i < quizStep));
+      if (quizStep >= 4){ show('card'); }
+      else { document.getElementById('quizQNum').textContent = 'Question ' + (quizStep+1) + ' of 4'; }
+    };
+  });
+
+  // trader card: start phase -> home
+  document.getElementById('startPhaseBtn').onclick = () => show('home');
+
+  // home: level nodes -> lesson (current level only, locked ones show a hint)
+  document.querySelectorAll('.level-node').forEach(n => {
+    n.style.cursor = 'pointer';
+    n.onclick = () => {
+      if (n.classList.contains('locked')){
+        n.style.borderColor = 'var(--coral)';
+        setTimeout(() => n.style.borderColor = '', 500);
+        return;
+      }
+      show('lesson');
+    };
+  });
+
+  // home tab bar -> jumps to the relevant screen
+  document.querySelectorAll('.tab-bar .tab').forEach((t,i) => {
+    t.style.cursor = 'pointer';
+    const map = ['home','lesson','trade','league','card'];
+    t.onclick = () => show(map[i]);
+  });
+
+  // lesson: true/false gives feedback then moves to trade
+  document.querySelectorAll('.quiz-check button').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('.quiz-check button').forEach(b => { b.style.background='var(--ink)'; b.style.borderColor='var(--border)'; });
+      btn.style.background = 'var(--green-dim)';
+      btn.style.borderColor = 'var(--green)';
+      setTimeout(() => show('trade'), 450);
+    };
+  });
+
+  // trade: buy/sell toggle actually toggles
+  document.querySelectorAll('.toggle-row button').forEach(btn => {
+    btn.onclick = () => {
+      btn.parentElement.querySelectorAll('button').forEach(b => b.classList.remove('sel'));
+      btn.classList.add('sel');
+    };
+  });
+  const confirmBtn = document.getElementById('confirmTradeBtn');
+  if (confirmBtn) confirmBtn.onclick = () => show('reward');
+
+  // reward screen buttons
+  const toLeagueBtn = document.getElementById('toLeagueBtn');
+  if (toLeagueBtn) toLeagueBtn.onclick = () => show('league');
+
+  // league: challenge a friend -> share
+  const challengeBtn = document.getElementById('challengeBtn');
+  if (challengeBtn) challengeBtn.onclick = () => show('share');
+
+  // league rows tappable -> jump to that person's (mock) profile feel, just pulses for now
+  document.querySelectorAll('.lb-row').forEach(r => { r.style.cursor='pointer'; });
+
+  // share screen buttons
+  const shareBtn = document.getElementById('shareStoryBtn');
+  if (shareBtn) shareBtn.onclick = () => {
+    shareBtn.textContent = 'Shared ✓';
+    setTimeout(() => { shareBtn.textContent = 'Share to story'; show('realdeal'); }, 700);
+  };
+  const inviteBtn = document.getElementById('inviteCrewBtn');
+  if (inviteBtn) inviteBtn.onclick = () => show('realdeal');
+
+  // real deal screen buttons -> loop back home
+  document.querySelectorAll('#realdealActions button').forEach(btn => {
+    btn.onclick = () => show('home');
   });
 </script>
 
