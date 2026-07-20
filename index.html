@@ -219,7 +219,7 @@
       <div class="progress-dots" id="quizDots">
         <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
       </div>
-      <h2 class="title">What's your trading vibe?</h2>
+      <h2 class="title" id="quizTitle">What's your trading vibe?</h2>
       <p class="sub" id="quizQNum">Question 1 of 4 — there's no wrong answer, this just picks your starter card. Tap any option.</p>
       <div class="quiz-option"><span class="quiz-emoji">😌</span> I'd rather wait and watch before doing anything</div>
       <div class="quiz-option"><span class="quiz-emoji">⚡</span> I want to jump in and figure it out as I go</div>
@@ -451,22 +451,73 @@
 
   // quiz screen: any option tap advances the quiz, 4th tap reveals the card
   let quizStep = 0;
-  const quizTitles = [
-    "What's your trading vibe?",
-    "How do you usually make decisions?",
-    "What worries you most about investing?",
-    "Last one — pick your instinct"
-  ];
-  document.querySelectorAll('.quiz-option').forEach(o => {
-    o.onclick = () => {
-      quizStep++;
-      const dots = document.querySelectorAll('#quizDots .dot');
-      dots.forEach((d,i) => d.classList.toggle('done', i < quizStep));
-      if (quizStep >= 4){ show('card'); }
-      else { document.getElementById('quizQNum').textContent = 'Question ' + (quizStep+1) + ' of 4'; }
-    };
-  });
+  const quizData = [
+  {
+    title: "What's your trading vibe?",
+    options: [
+      "😌 I'd rather wait and watch before doing anything",
+      "⚡ I want to jump in and figure it out as I go",
+      "📊 I want to understand the 'why' before I move",
+      "🎯 I just want to win the leaderboard, honestly"
+    ]
+  },
+  {
+    title: "How do you usually make decisions?",
+    options: [
+      "📚 I research before deciding",
+      "👥 I ask my friends or family",
+      "⚡ I trust my instinct",
+      "🎥 I watch videos first"
+    ]
+  },
+  {
+    title: "What worries you most about investing?",
+    options: [
+      "💸 Losing money",
+      "🤔 Not knowing enough",
+      "📉 Market crashes",
+      "😅 Making the wrong choice"
+    ]
+  },
+  {
+    title: "Last one — pick your instinct",
+    options: [
+      "🚀 Take the opportunity",
+      "🛡️ Play it safe",
+      "📈 Think long term",
+      "🤝 Ask someone experienced"
+    ]
+  }
+];
+ 
 
+document.querySelectorAll('.quiz-option').forEach((option, index) => {
+  option.onclick = () => {
+
+    quizStep++;
+
+    const dots = document.querySelectorAll('#quizDots .dot');
+    dots.forEach((d, i) => d.classList.toggle('done', i < quizStep));
+
+    if (quizStep >= quizData.length) {
+      show('card');
+      return;
+    }
+
+    // Update title
+    document.getElementById('quizTitle').textContent =
+      quizData[quizStep].title;
+
+    // Update question number
+    document.getElementById('quizQNum').textContent =
+      `Question ${quizStep + 1} of ${quizData.length}`;
+
+    // Update options
+    document.querySelectorAll('.quiz-option').forEach((btn, i) => {
+      btn.textContent = quizData[quizStep].options[i];
+    });
+  };
+});
   // trader card: start phase -> home
   document.getElementById('startPhaseBtn').onclick = () => show('home');
 
