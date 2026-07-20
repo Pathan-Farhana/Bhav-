@@ -2,102 +2,54 @@
 
 ## Research Approach
 
-To better understand the target audience, I conducted two informal interviews with teenagers in the target age group (13–19 years). The objective was to understand their awareness of the stock market, their interest in learning through a gamified platform, and their perception of involving parents before investing.
+To understand the target users better, I started with secondary research instead of assumptions. I looked at reports on Gen-Z investing behaviour, financial literacy, and how young users interact with learning and gamified apps. The key findings from this research are summarized in the **Design Rationale** document.
 
-The interviews were conversational and lasted around 15 minutes each.
-
----
-
-
-## Participant 1 — Rohan (16)
-
-### About
-
-Rohan has started following finance content on Instagram and YouTube. He has heard terms like SIP, IPO and mutual funds, but has never actually invested or tried a stock market simulator.
-
-### Goals
-
-* Understand how investing works.
-* Learn without risking real money.
-* Build confidence before using actual investment apps.
-
-### Pain Points
-
-* Doesn't know where to start.
-* Feels afraid of making mistakes.
-* Most finance content feels too long or difficult.
-
-### Design Implication
-
-The first simulated trade should happen early in the experience so users feel involved instead of spending too much time reading lessons.
+Based on these patterns, I identified two common types of users that Bhav should support. These aren't real individuals—they represent behaviours and motivations that appeared repeatedly during my research.
 
 ---
 
-## Participant 2 — Ananya (17)
+## User Perspective 1 — Curious, but Doesn't Know Where to Start
 
-### About
+Many teenagers are already exposed to investing through Instagram, YouTube, or conversations at home. They have heard words like **SIP**, **IPO**, and **mutual funds**, but have never invested or even tried a stock market simulator.
 
-Ananya prefers learning carefully before making decisions. She likes seeing examples and understanding the risks before trying something herself.
+They're interested in learning, but most educational content feels too technical or too long. More importantly, they are afraid of making mistakes because they don't have a safe place to practice.
 
-### Goals
+### What this means for Bhav
 
-* Learn investing step by step.
-* Start with small amounts instead of taking big risks.
-* See how others perform before participating.
-
-### Pain Points
-
-* Doesn't want to lose money.
-* Finds stock market terminology confusing.
-* Needs confidence before taking action.
-
-### Design Implication
-
-The product should encourage small, low-risk decisions first and use social features like leaderboards and shared progress to build confidence.
+* Let users experience their first simulated trade within the first few minutes.
+* Keep lessons short and interactive.
+* Build confidence through practice instead of long explanations.
 
 ---
 
-# Interview Guide (Future Research)
+## User Perspective 2 — Interested, but Wants to Feel Safe First
 
-If more time were available, I would interview 2–3 teenagers between the ages of 13 and 19 to validate the product assumptions.
+Some teenagers prefer to understand things slowly before taking action. Instead of chasing quick returns, they want to know what they're doing and why.
 
-### Warm-up
+They are more comfortable learning through examples, watching how others perform, and gradually building confidence before making decisions.
 
-* Have you ever heard about investing or the stock market?
-* Where do you usually learn about money or finance?
-* Has anyone in your family talked to you about investing?
+### What this means for Bhav
 
-### Current Behaviour
-
-* What apps do you use every day?
-* What makes you keep opening those apps?
-* Have you used any apps with streaks, rewards or levels?
-
-### Product Feedback
-
-(After showing the prototype)
-
-* What is your first impression?
-* Which screen do you like the most?
-* Was anything confusing?
-* Would you use this regularly? Why or why not?
-* Would you share your progress with your friends?
-
-### Parent Involvement
-
-* If this app later asked you to connect a parent's account before investing real money, how do you think your parents would react?
-* Would that make you feel more confident or less interested?
+* Start with simple, low-risk activities.
+* Use leaderboards and community challenges to create motivation.
+* Unlock real investing only after users have demonstrated consistent learning through simulations.
 
 ---
 
-# What I Want to Validate
+## Questions I'd Validate with Real Users
 
-If interviews are conducted, I would mainly look for answers to these questions:
+If Bhav were developed further, these are the questions I would validate through user interviews:
 
-* Does the game-like learning experience make investing feel less intimidating?
-* Are users interested in simulated trading before investing real money?
-* Do streaks, badges and leaderboards encourage them to return?
-* How do teenagers feel about involving their parents before making real investments?
-* Which part of the learning journey feels confusing or unnecessary?
+* How much do teenagers already know about investing?
+* Does learning through a game feel more engaging than watching videos or reading articles?
+* Would virtual money make them more comfortable trying investing for the first time?
+* Which rewards motivate them the most—badges, streaks, or competing with friends?
+* How do they feel about involving their parents before investing real money?
 
-These insights would help improve the next version of Bhav and validate whether the current assumptions match real user behaviour.
+---
+
+## Key Takeaways
+
+The research suggests that teenagers are curious about investing but often lack confidence to begin. Instead of solving this with more content, Bhav focuses on helping users learn by doing.
+
+The product combines short lessons, simulated trading, and game-like progression to reduce fear, build confidence, and prepare users for responsible investing in the future.
