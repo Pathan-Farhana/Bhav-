@@ -1,0 +1,104 @@
+<svg viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect width="1200" height="900" fill="#FBFAF7"/>
+
+  <text x="40" y="45" font-size="24" font-weight="700" fill="#10162B">Bhav — first-time user flow + learning phases</text>
+  <text x="40" y="68" font-size="13" fill="#6B7280">From app open to first real-money trade</text>
+
+  <!-- FTUE row -->
+  <text x="40" y="105" font-size="13" font-weight="700" fill="#0F6E56">FIRST-TIME EXPERIENCE (under 3 minutes)</text>
+
+  <!-- box helper pattern manually -->
+  <g>
+    <rect x="40" y="120" width="170" height="70" rx="10" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+    <text x="125" y="148" font-size="13" font-weight="700" fill="#085041" text-anchor="middle">Splash</text>
+    <text x="125" y="166" font-size="11" fill="#0F6E56" text-anchor="middle">Ticker-tape intro</text>
+  </g>
+  <path d="M210 155 H240" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="240" y="120" width="180" height="70" rx="10" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+    <text x="330" y="141" font-size="13" font-weight="700" fill="#085041" text-anchor="middle">"What's your trading vibe?"</text>
+    <text x="330" y="160" font-size="11" fill="#0F6E56" text-anchor="middle">4-question quiz</text>
+    <text x="330" y="175" font-size="11" fill="#0F6E56" text-anchor="middle">picks an archetype</text>
+  </g>
+  <path d="M420 155 H450" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="450" y="120" width="180" height="70" rx="10" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+    <text x="540" y="141" font-size="13" font-weight="700" fill="#633806" text-anchor="middle">Trader Card reveal</text>
+    <text x="540" y="160" font-size="11" fill="#854F0B" text-anchor="middle">+10,000 Chips gifted</text>
+    <text x="540" y="175" font-size="11" fill="#854F0B" text-anchor="middle">shareable moment</text>
+  </g>
+  <path d="M630 155 H660" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="660" y="120" width="180" height="70" rx="10" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+    <text x="750" y="141" font-size="13" font-weight="700" fill="#085041" text-anchor="middle">First 90-sec lesson</text>
+    <text x="750" y="160" font-size="11" fill="#0F6E56" text-anchor="middle">"What even IS a stock?"</text>
+    <text x="750" y="175" font-size="11" fill="#0F6E56" text-anchor="middle">+ 2-question check</text>
+  </g>
+  <path d="M840 155 H870" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="870" y="120" width="180" height="70" rx="10" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+    <text x="960" y="141" font-size="13" font-weight="700" fill="#633806" text-anchor="middle">First simulated buy</text>
+    <text x="960" y="160" font-size="11" fill="#854F0B" text-anchor="middle">real (delayed) price,</text>
+    <text x="960" y="175" font-size="11" fill="#854F0B" text-anchor="middle">fake money → reward</text>
+  </g>
+
+  <path d="M960 190 V230" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="820" y="230" width="280" height="55" rx="10" fill="#FAECE7" stroke="#993C1D" stroke-width="1"/>
+    <text x="960" y="255" font-size="13" font-weight="700" fill="#712B13" text-anchor="middle">Prompted to invite a friend</text>
+    <text x="960" y="272" font-size="11" fill="#993C1D" text-anchor="middle">/ see leaderboard placement</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="40" y1="330" x2="1160" y2="330" stroke="#E5E3DC" stroke-width="1"/>
+
+  <text x="40" y="365" font-size="13" font-weight="700" fill="#0F6E56">LEARNING PHASES (the "game levels")</text>
+
+  <!-- Vertical phase flow -->
+  <g id="phases">
+    <!-- Phase boxes -->
+    <rect x="40" y="390" width="1120" height="60" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+    <text x="65" y="415" font-size="13" font-weight="700" fill="#3C3489">1 · Rookie</text>
+    <text x="65" y="433" font-size="11" fill="#534AB7">Stock, exchange, index, IPO basics — unlocks watchlist (delayed prices)</text>
+
+    <rect x="40" y="460" width="1120" height="60" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+    <text x="65" y="485" font-size="13" font-weight="700" fill="#3C3489">2 · Chart Whiz</text>
+    <text x="65" y="503" font-size="11" fill="#534AB7">Candlesticks, trend reading via swipe mini-game — unlocks chart overlays</text>
+
+    <rect x="40" y="530" width="1120" height="60" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+    <text x="65" y="555" font-size="13" font-weight="700" fill="#3C3489">3 · Portfolio Builder</text>
+    <text x="65" y="573" font-size="11" fill="#534AB7">Diversification, risk, sectors via drag-drop — unlocks first simulated buy order</text>
+
+    <rect x="40" y="600" width="1120" height="60" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+    <text x="65" y="625" font-size="13" font-weight="700" fill="#3C3489">4 · Strategist</text>
+    <text x="65" y="643" font-size="11" fill="#534AB7">Order types, SIPs, scenario drills — unlocks full simulator vs real market data</text>
+
+    <rect x="40" y="670" width="1120" height="60" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+    <text x="65" y="695" font-size="13" font-weight="700" fill="#3C3489">5 · Market Pro</text>
+    <text x="65" y="713" font-size="11" fill="#534AB7">Weekly Trading League, news literacy — builds a Trust Score from decision quality</text>
+
+    <rect x="40" y="740" width="1120" height="70" rx="10" fill="#FAECE7" stroke="#993C1D" stroke-width="1"/>
+    <text x="65" y="766" font-size="13" font-weight="700" fill="#712B13">6 · Real Deal</text>
+    <text x="65" y="784" font-size="11" fill="#993C1D">18+: self-KYC, own account. Under 18: parent links their demat account,</text>
+    <text x="65" y="799" font-size="11" fill="#993C1D">teen's Trust Score becomes a "recommend a trade" the parent approves</text>
+
+    <!-- connecting arrows -->
+    <path d="M600 450 V460" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M600 520 V530" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M600 590 V600" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M600 660 V670" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M600 730 V740" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="40" y="850" font-size="11" fill="#9CA3AF">Each phase = one level on the home-screen game board. Legal note: minors cannot hold demat accounts directly in India, so Phase 6 is gated by guardian linkage rather than age alone.</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#9CA3AF"/>
+    </marker>
+  </defs>
+</svg>
