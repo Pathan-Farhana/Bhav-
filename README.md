@@ -22,7 +22,7 @@ Stock Market Learning Platform for Teenagers · Product Design Intern Assignment
 
 ## Suggested order to present these
 
-1. Start with the **prototype** (`Bhav_Interactive_Prototype.html`) — it's the fastest way for a reviewer to feel the product before reading anything.
+1. Start with the **prototype** (`index.html`) — it's the fastest way for a reviewer to feel the product before reading anything.
 2. Then the **product document** for the "why" behind what they just clicked through.
 3. **Design brief** for process/iteration credit.
 4. **Flows and wireframes** to show the design progression from sketch to final.
