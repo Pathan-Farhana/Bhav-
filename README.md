@@ -3,6 +3,10 @@ Stock Market Learning Platform for Teenagers · Product Design Intern Assignment
 
 **Bhav** (Hindi/Hinglish slang for "price" or "the vibe of something") is a gamified stock market learning platform for Indian teens 13–19, moving them from a fake-money simulator to real, guardian-linked investing as they earn trust.
 
+###  Live Prototype
+**Prototype:** https://pathan-farhana.github.io/Bhav-/
+
+*(Best viewed on desktop for the full interactive experience.)*
 ---
 
 ## Files in this submission
