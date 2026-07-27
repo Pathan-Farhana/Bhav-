@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bhav — Simulated Trade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="page-label">/trade &nbsp;<span>simulated buy/sell</span></div>
+<div class="phone"><div class="notch"></div>
+  <div class="screen">
+    <div class="ticker"><span>simulated trade · chips only · no real money at risk</span></div>
+    <div class="content">
+      <h2 class="title">TATASTEEL</h2>
+      <div class="price-row"><div class="price-big">₹148.20</div><div class="price-change">▲ 1.8%</div></div>
+      <div class="delayed-tag">price delayed 15 min · practice trade</div>
+      <div class="toggle-row" id="toggleRow">
+        <button class="sel" onclick="selectBtn(this)">Buy</button>
+        <button onclick="selectBtn(this)">Sell</button>
+      </div>
+      <div class="chip-input"><input type="text" value="500" readonly><span style="font-size:12px; color:var(--text-2);">chips</span></div>
+      <p class="sub">You'll own ~3.37 shares · balance after: ₹11,950</p>
+      <a class="btn-primary" href="../reward/">Confirm practice buy</a>
+      <a class="btn-ghost" href="../reward/">What's an order type?</a>
+    </div>
+  </div>
+</div>
+<script>
+function selectBtn(btn){
+  document.querySelectorAll('#toggleRow button').forEach(b => b.classList.remove('sel'));
+  btn.classList.add('sel');
+}
+</script>
+</body>
+</html>
